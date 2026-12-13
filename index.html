@@ -212,13 +212,13 @@ section.hol{background:var(--shell);border-bottom:1px solid var(--line);padding:
 .hol-note{font-size:.95rem;color:var(--soft)}
 .hol-note a{color:var(--palm);font-weight:700}
 .hol-photo{margin:0}
-.hol-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.hol-photo .slider{aspect-ratio:4/3;border-radius:6px}
 .hol-photo figcaption{font-size:.9rem;color:var(--soft);margin-top:6px}
 .hol[hidden]{display:none}
 @media (max-width:860px){
   .hol-in{grid-template-columns:1fr;gap:18px;padding:24px 20px 30px}
   .hol-photo{order:-1}
-  .hol-photo img{aspect-ratio:16/9}
+  .hol-photo .slider{aspect-ratio:3/2}
   .hol-form{grid-template-columns:1fr}
 }
 /* mobile header: keep it on one tidy row */
@@ -280,7 +280,7 @@ section.hol{background:var(--shell);border-bottom:1px solid var(--line);padding:
       <p class="hol-note"><span data-i="hol.note">Not sure how many coconuts you need?</span> <a href="quiz.html" data-i="hol.quiz">Take the 2-minute supply quiz</a></p>
       <p class="hol-note"><span data-i="hol.mail">Or write to us:</span> <a href="mailto:impcocomz@gmail.com">impcocomz@gmail.com</a></p>
     </div>
-    <figure class="hol-photo"><img src="img/n-bags.jpg" alt="Bags of coconuts stacked on pallets" loading="eager"><figcaption data-i="hol.cap">Bags packed at our packing house in Inhambane.</figcaption></figure>
+    <figure class="hol-photo"><div class="slider" id="hslider"><img src="img/n-mature.jpg" alt="A mature coconut split in two, showing thick white kernel" class="slide on" data-k="sl1" style="object-position:50% 45%" fetchpriority="high"><img src="img/n-palm.jpg" alt="A man climbing a coconut palm" class="slide" data-k="sl0" style="object-position:50% 60%" decoding="async"><img src="img/n-open.jpg" alt="A germinating coconut, opened, held in a hand" class="slide" data-k="sl2" style="object-position:50% 50%" decoding="async"><img src="img/n-worker.jpg" alt="A worker carrying a crate of coconuts through a doorway" class="slide" data-k="sl5" style="object-position:50% 45%" decoding="async"><img src="img/n-loading.jpg" alt="Workers loading bags onto a truck" class="slide" data-k="sl8" style="object-position:50% 50%" decoding="async"><img src="img/n-truck.jpg" alt="A box truck parked under trees at night" class="slide" data-k="sl10" style="object-position:40% 55%" decoding="async"><button type="button" class="arrow prev" aria-label="Previous photo">‹</button><button type="button" class="arrow next" aria-label="Next photo">›</button><div class="dots"><button type="button" class="dot" aria-label="Photo 1" aria-pressed="true"></button><button type="button" class="dot" aria-label="Photo 2" aria-pressed="false"></button><button type="button" class="dot" aria-label="Photo 3" aria-pressed="false"></button><button type="button" class="dot" aria-label="Photo 4" aria-pressed="false"></button><button type="button" class="dot" aria-label="Photo 5" aria-pressed="false"></button><button type="button" class="dot" aria-label="Photo 6" aria-pressed="false"></button></div></div><figcaption id="hsl-cap" data-i="sl1">A mature coconut, opened: thick white kernel.</figcaption></figure>
   </div>
 </section>
 
@@ -577,6 +577,19 @@ section.hol{background:var(--shell);border-bottom:1px solid var(--line);padding:
     function stop(){ if(tm) clearInterval(tm); tm=null; }
     document.getElementById('sl-prev').addEventListener('click',function(){go(i-1);start();});
     document.getElementById('sl-next').addEventListener('click',function(){go(i+1);start();});
+    dt.forEach(function(e,k){e.addEventListener('click',function(){go(k);start();});});
+    sl.addEventListener('mouseenter',stop); sl.addEventListener('mouseleave',start); start();
+  })();
+  (function(){
+    var sl=document.getElementById('hslider'); if(!sl) return;
+    var im=sl.querySelectorAll('.slide'), dt=sl.querySelectorAll('.dot'), cap=document.getElementById('hsl-cap'), i=0, tm=null;
+    function go(n){ i=(n+im.length)%im.length;
+      im.forEach(function(e,k){e.classList.toggle('on',k===i);}); dt.forEach(function(e,k){e.setAttribute('aria-pressed',k===i);});
+      var k=im[i].getAttribute('data-k'); cap.setAttribute('data-i',k); cap.textContent=(lang==='pt'?PT:EN)[k]; }
+    function start(){ stop(); if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; tm=setInterval(function(){go(i+1);},4500); }
+    function stop(){ if(tm) clearInterval(tm); tm=null; }
+    sl.querySelector('.prev').addEventListener('click',function(){go(i-1);start();});
+    sl.querySelector('.next').addEventListener('click',function(){go(i+1);start();});
     dt.forEach(function(e,k){e.addEventListener('click',function(){go(k);start();});});
     sl.addEventListener('mouseenter',stop); sl.addEventListener('mouseleave',start); start();
   })();
