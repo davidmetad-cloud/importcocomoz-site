@@ -1,7 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://importcocomoz.com/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://importcocomoz.com/coconut-business-opportunity.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://importcocomoz.com/about.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://importcocomoz.com/quiz.html</loc><lastmod>2026-12-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://importcocomoz.com/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/coconut-business-opportunity.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-business-opportunity.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-business-opportunity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-business-opportunity.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/coconut-business-opportunity.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-business-opportunity.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-business-opportunity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-business-opportunity.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/about.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/quiz.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/quiz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/quiz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/quiz.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/quiz.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/quiz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/quiz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/quiz.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/coconut-supplier-south-africa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-south-africa.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/coconut-supplier-south-africa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-south-africa.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/coconut-supplier-southern-africa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-southern-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-southern-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-southern-africa.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/coconut-supplier-southern-africa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-southern-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-southern-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-southern-africa.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/coconut-supplier-uae-middle-east.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-uae-middle-east.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-uae-middle-east.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-uae-middle-east.html"/>
+  </url>
+  <url>
+    <loc>https://importcocomoz.com/pt/coconut-supplier-uae-middle-east.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://importcocomoz.com/coconut-supplier-uae-middle-east.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/coconut-supplier-uae-middle-east.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/coconut-supplier-uae-middle-east.html"/>
+  </url>
 </urlset>

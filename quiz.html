@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coconut Supply Score 2027 | Import Coconut From Mozambique</title>
 <meta name="description" content="Twelve quick questions to see if your business is ready for a full load of fresh Mozambican coconuts in 2027.">
 <link rel="canonical" href="https://importcocomoz.com/quiz.html">
+<link rel="alternate" hreflang="en" href="https://importcocomoz.com/quiz.html">
+<link rel="alternate" hreflang="pt" href="https://importcocomoz.com/pt/quiz.html">
+<link rel="alternate" hreflang="x-default" href="https://importcocomoz.com/quiz.html">
 <link rel="icon" type="image/png" href="img/mark.png">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -205,10 +208,14 @@ function setLang(l){
   try{localStorage.setItem('icm-lang',l);}catch(e){}
   if(shown) show();
 }
-document.getElementById('l-en').addEventListener('click',function(){setLang('en');});
-document.getElementById('l-pt').addEventListener('click',function(){setLang('pt');});
+var PL=document.documentElement.getAttribute('data-page-lang')||'en';
+  function altUrl(l){var a=document.querySelector('link[rel="alternate"][hreflang="'+l+'"]');return a?a.getAttribute('href'):null;}
+  function goLang(l){try{localStorage.setItem('icm-lang',l);}catch(e){} var u=altUrl(l); if(l!==PL&&u){location.href=u+location.hash;} else setLang(l);}
+  document.getElementById('l-en').addEventListener('click',function(){goLang('en');});
+document.getElementById('l-pt').addEventListener('click',function(){goLang('pt');});
 var saved=null; try{saved=localStorage.getItem('icm-lang');}catch(e){}
-setLang(saved==='pt'?'pt':'en');
+if(saved&&saved!==PL&&altUrl(saved)){location.replace(altUrl(saved)+location.hash);}
+  setLang(PL);
 </script>
 </body>
 </html>
